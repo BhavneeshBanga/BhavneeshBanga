@@ -1,116 +1,61 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./graph-still.svg">
+  <img width="100%" alt="Bhavneesh Banga — My GitHub graph died. 123 live cells dwindle to zero in 193 generations." src="./graph.svg">
+</picture>
 
-# Bhavneesh Banga
+I fed 52 weeks of GitHub activity into [Conway’s Game of Life](https://github.com/BhavneeshBanga/game-of-life-contribution-grid). Each of my **123 green days** started as a live cell. At generation **193**, the last two blinked out.
 
-**Full Stack Developer · Data Science & ML/AI Enthusiast · B.Tech CSE '28**
+### Which Tuesday keeps the graph moving forever?
 
+<img align="right" width="116" alt="The last seven weeks of the starting grid. A, B and C mark three empty Tuesdays in weeks 48, 49 and 50." src="./tuesdays.svg">
 
-[![GitHub](https://img.shields.io/badge/GitHub-BhavneeshBanga-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BhavneeshBanga)
+I tried turning **one** extra square green in the starting grid. Pick a Tuesday to see what happened.
 
-</div>
+<details>
+<summary><kbd>A</kbd> &nbsp; Tuesday, week 48</summary>
 
----
+**Frozen.** At generation 44, four cells settle into a 2 × 2 block. Each has exactly three neighbors, so the square stays put.
 
-## About Me
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./week-48-still.svg">
+  <img width="100%" alt="The board settles into a four-cell block." src="./week-48.svg">
+</picture>
 
-Hey! I'm **Bhavneesh**, a 2nd year Computer Science student passionate about building things that actually matter. I work at the intersection of **Full Stack Development** and **AI/ML** — turning ideas into working products.
+</details>
 
-- 🎓 B.Tech CSE, 2nd Year
-- 🚀 Currently building **BhavAI** — an AI-powered sandbox tool to help you with development
-- 🧠 Exploring Large Language Models, ML pipelines & scalable web systems
-- 💻 Solving problems daily on LeetCode
-- 📍 Sirhind, Punjab, India
+<details>
+<summary><kbd>B</kbd> &nbsp; Tuesday, week 49</summary>
 
----
+**Still moving.** At generation 42, five cells form a glider. Every four generations it moves one row down and one column left. The edges wrap, so it visits all 364 squares and returns to its exact starting pattern **1,456 generations** later.
 
-<!-- Snake Game Reppo View -->
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./week-49-still.svg">
+  <img width="100%" alt="A five-cell glider crosses the grid, wrapping around its edges." src="./week-49.svg">
+</picture>
 
-<div align="center">
+</details>
 
-## 🛠 Tech Stack
+<details>
+<summary><kbd>C</kbd> &nbsp; Tuesday, week 50</summary>
 
-**Languages**
+**Gone.** By generation 2, the extra square has left no trace. The board matches the original again, right down to the last two cells disappearing at generation 193.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./week-50-still.svg">
+  <img width="100%" alt="The last two cells vanish at generation 193." src="./week-50.svg">
+</picture>
 
-**Frontend**
+</details>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+[Python replay](./replay.py) &nbsp;·&nbsp; [Grid generator](https://github.com/BhavneeshBanga/game-of-life-contribution-grid/blob/7d9c8b7a17cb88e8951e043d944ddb55e712beee/life_grid.py)
 
-**Backend**
+## Hey, I’m Bhavneesh Banga.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+I study computer science in Punjab, India (class of 2028). I’ve built two Python CLIs. Both answer to `bhav`.
 
-**AI / ML**
+- [**`bhav wake up`**](https://github.com/BhavneeshBanga/BhavAI-Terminal-Edition) starts **BhavAI**, a terminal coding agent that can read a repo, plan changes and edit files.
+- [**`bhav init`**](https://github.com/BhavneeshBanga/Git_Github_clone_python) starts a repository in **bhavgit**, the little version of Git I wrote to understand what happens when I commit.
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+[**LocalDrop**](https://github.com/BhavneeshBanga/LocalDrop) lets you scan a QR code to share files over Wi-Fi. Somehow it escaped being called `bhav send`.
 
-**Databases & Tools**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-## 🚀 Featured Project
-
-### [ClarityAI](https://github.com/BhavneeshBanga/ClarityAI)
-> *Bringing clarity to human decision-making through AI*
-
-An intelligent decision-support system that helps people cut through noise, analyze options, and make confident choices — powered by AI reasoning.
-
-`Python` `LLM` `Full Stack` `Decision Intelligence`
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=BhavneeshBanga&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BhavneeshBanga&layout=compact&theme=github_dark&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=BhavneeshBanga&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
-
-
-<div align="center">
-
-*"Build things. Break things. Learn everything."*
-
-![Profile Views](https://komarev.com/ghpvc/?username=BhavneeshBanga&color=0e75b6&style=flat)
-
-</div>
-
-<!-- game-of-life-contribution-grid -->
----
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/BhavneeshBanga/BhaviBanga/output/life-grid-dark.svg"
-    alt="Game of Life Contribution Grid"
-  />
-</div>
-
-
-
-
+[LinkedIn](https://www.linkedin.com/in/bhavneeshbanga/) &nbsp;·&nbsp; [All projects](https://github.com/BhavneeshBanga?tab=repositories) &nbsp;·&nbsp; [Watch a black hole eat the graph](https://raw.githubusercontent.com/BhavneeshBanga/Black-Hole-Grid-Animation/main/dist/blackhole-grid-dark.svg)
